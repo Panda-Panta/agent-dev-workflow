@@ -1,6 +1,6 @@
 # 仓库维护入口
 
-维护本仓库时先读取 [agent-dev-workflow/SKILL.md](agent-dev-workflow/SKILL.md)，再读取 [开发计划与结构索引](DEVELOPMENT_PLAN.md)。用户当前的具体要求优先；已委派的 subagent 只执行获派范围。
+维护本仓库时先读取 [agent-dev-workflow/SKILL.md](agent-dev-workflow/SKILL.md)，再从根计划的[结构与职责](DEVELOPMENT_PLAN.md#结构与职责)定位本次目标文件。用户当前的具体要求优先，已委派的 subagent 只执行获派范围。
 
 本仓库采用个人轻量流程：修改已有正文，按影响验证，不为小改动新增整套记录。默认在 `test` 修改与验证，通过后以 PR 或允许的直接合入更新 `main`；特殊用途分支按 skill 处理。主 agent 串行协调 Git 和交付。
 
