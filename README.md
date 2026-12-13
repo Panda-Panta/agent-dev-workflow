@@ -42,7 +42,7 @@
 | 从项目结构索引定位实现和测试文件，维护计划和索引 | [结构定位](agent-dev-workflow/references/planning.md#用结构索引定位文件) · [规划与维护](agent-dev-workflow/references/planning.md) |
 | 共享接口、字段或事件发生变化时确定下游与验收路径 | [跨模块影响分析](agent-dev-workflow/references/planning.md#跨模块影响分析) |
 | 偶发读写错误、跨模块故障或性能退化 | [疑难故障定位](agent-dev-workflow/references/development-modes.md#疑难故障定位) · [性能退化对照](agent-dev-workflow/references/development-modes.md#性能退化对照) |
-| 并行派工、文件归属与集成 | [并行规则](agent-dev-workflow/references/parallel.md) |
+| 并行派工、子代理思考强度、文件归属与集成 | [并行规则](agent-dev-workflow/references/parallel.md) · [思考强度上限 Max](agent-dev-workflow/references/parallel.md#子代理思考强度) |
 | 工具与文档分类，每次提交前处理项目生成文件 | [文件与自动化](agent-dev-workflow/references/files-and-automation.md) · [提交前清理](agent-dev-workflow/references/files-and-automation.md#在明确节点清理) |
 | 开发日志、使用说明与交接 | [文档规范](agent-dev-workflow/references/documentation.md) |
 | 分支、远端、安装与回退 | [交付规则](agent-dev-workflow/references/delivery.md) |

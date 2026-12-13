@@ -5,7 +5,9 @@ description: 软件开发任务的默认流程，用于新建项目、功能更�
 
 # Agent 软件开发通用流程
 
-主 agent 负责需求拆分、计划、协调、集成和交付；subagent 负责边界明确的工作包。以本文件的原则和阶段为入口，遇到相应操作再读取链接的细则。规则在对应 references 维护，模板只记录项目事实，避免多份规程分叉。
+主 agent 负责需求拆分、计划、协调、集成和交付，subagent 负责边界明确的工作包。**所有 subagent 的思考强度最高为 Max**，首次派工、重试和续派都按[子代理思考强度](references/parallel.md#子代理思考强度)执行。
+
+以本文件的原则和阶段为入口，遇到相应操作再读取链接的细则。规则在对应 references 维护，模板只记录项目事实，避免多份规程分叉。
 
 [查看完整开发流程图](references/development-workflow.svg)
 

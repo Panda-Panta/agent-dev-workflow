@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 2136" width="1220" height="2136" role="img" aria-labelledby="diagram-title diagram-description" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
 <title id="diagram-title">Agent 软件开发完整流程图</title>
-<desc id="diagram-description">纯问答或只读审查直接答复，单独沉淀经验进入已有文档或领域技能。开发任务从项目结构索引定位，复用资源并选择自动化，仅需规划时交付计划。实施按协调收益独立进行或并行，集成和验证。验证失败时定位修复后复验。依赖输入或环境而无法验证时，说明已证实范围与接续条件并交接。每次提交前清理本批产物、核对暂存并同步维护结构索引，后续批次回到计划。无 Git 或不提交时在移交前清理。通过验证的 test 候选合入 main，按授权交付，再处理新增或保留条件变化的产物，沉淀经验和交接。</desc>
+<desc id="diagram-description">纯问答或只读审查直接答复，单独沉淀经验进入已有文档或领域技能。开发任务从项目结构索引定位，复用资源并选择自动化，仅需规划时交付计划。实施按协调收益独立进行或并行。所有子 Agent 的思考强度上限为 Max，保留较低档位。无法保证上限时由主 Agent 直接处理。主 Agent 统一集成和验证。验证失败时定位修复后复验。依赖输入或环境而无法验证时，说明已证实范围与接续条件并交接。每次提交前清理本批产物、核对暂存并同步维护结构索引，后续批次回到计划。无 Git 或不提交时在移交前清理。通过验证的 test 候选合入 main，按授权交付，再处理新增或保留条件变化的产物，沉淀经验和交接。</desc>
 <rect width="1220" height="2136" fill="#F5F7F6"/>
 <g id="page-header">
   <text x="48" y="60" font-size="43" font-weight="700" fill="#19353D" text-anchor="start">Agent 软件开发完整流程</text>
@@ -114,9 +114,9 @@
   <text x="171" y="828" font-size="23" font-weight="700" fill="#19353D" text-anchor="start">主 Agent 实施或按依赖分批推进</text>
   <text x="171" y="855" font-size="18" font-weight="400" fill="#435961" text-anchor="start">集中处理同一写入点，按计划使用工具。</text>
 </g>
-<g id="parallel" aria-label="多个子 Agent 并行实施">
+<g id="parallel" aria-label="子 Agent 并行，思考强度最高 Max">
   <rect x="775" y="797" width="390" height="76" rx="12" fill="#EAF0F8" stroke="#AAB9CF" stroke-width="1.45"/>
-  <text x="795" y="827" font-size="21" font-weight="700" fill="#2D456A" text-anchor="start">多个子 Agent 并行实施</text>
+  <text x="795" y="827" font-size="21" font-weight="700" fill="#2D456A" text-anchor="start">子 Agent 并行，思考强度最高 Max</text>
   <text x="795" y="854" font-size="17" font-weight="400" fill="#415674" text-anchor="start">独占写入范围，主 Agent 协调共享接口。</text>
 </g>
 <g id="integrate" aria-label="主 Agent 集成并验证真实行为">
@@ -216,8 +216,8 @@
   <text x="795" y="2080" font-size="17" font-weight="400" fill="#476065" text-anchor="start">写清下一项可执行动作或恢复条件。</text>
 </g>
 <g id="dev-label"><text x="427" y="244" font-size="16" font-weight="600" fill="#547176" text-anchor="start">开发、修复或维护</text></g>
-<g id="solo-label"><text x="427" y="782" font-size="16" font-weight="600" fill="#547176" text-anchor="start">适合直接做或有前置依赖</text></g>
-<g id="parallel-label"><text x="953" y="780" font-size="16" font-weight="600" fill="#475F8B" text-anchor="end">独立任务并行有收益</text></g>
+<g id="solo-label"><text x="427" y="782" font-size="16" font-weight="600" fill="#547176" text-anchor="start">宜单做、有依赖或无法保证上限</text></g>
+<g id="parallel-label"><text x="953" y="780" font-size="16" font-weight="600" fill="#475F8B" text-anchor="end">独立任务并行有收益，保留较低档位</text></g>
 <g id="fail-label"><text x="658" y="1086" font-size="16" font-weight="600" fill="#956028" text-anchor="middle">未通过</text></g>
 <g id="pass-label"><text x="427" y="1173" font-size="16" font-weight="600" fill="#547176" text-anchor="start">通过</text></g>
 <g id="commit-mode-label"><text x="427" y="1327" font-size="16" font-weight="600" fill="#547176" text-anchor="start">本批创建 Git 提交</text></g>
